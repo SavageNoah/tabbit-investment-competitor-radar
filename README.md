@@ -31,6 +31,7 @@ Tabbit 链接：[投前赛道竞对雷达](https://web.tabbit.com/share/skill/jB
 可直接试跑的示例：
 
 - [仓储双臂机器人投前扫描](examples/warehouse-dual-arm-robot.md)：演示如何先划定赛道边界、区分直接竞品与替代方案，并把弱证据留在待验证清单。
+- [AI 数据中心电力与冷却基础设施投前扫描](examples/ai-data-center-power-cooling.md)：演示如何把 IEA、DOE、EPRI 等公开需求背景转成赛道边界、价值链分组、约束风险和待验证问题。
 
 ## 原创性说明
 
